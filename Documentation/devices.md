@@ -55,7 +55,7 @@
 - Samsung Galaxy S4 Mini Value Edition - GT-I9195I
 - Samsung Galaxy Tab 4 10.1 (2015) - SM-T533
 - Samsung Galaxy Tab A 8.0 (2015) - SM-T350, SM-T355, SM-T355Y, SM-T357W
-- Samsung Galaxy Tab A 9.7 (2015) - SM-T550, SM-T555
+- Samsung Galaxy Tab A 9.7 (2015) - SM-T550, SM-T555, SM-P550
 - Samsung Galaxy Tab E 9.6 WiFi (2015) - SM-T560NU
 - Vivo V3-Max /Vivo V3-Max A (2016) - pd1523
 - Vivo Y13L / Y613f / Y913 - PD1304CL, PD1304CF, PD1304CV (use lk1st quirky - see comment in `lk2nd/device/dts/msm8916/msm8916-vivo-cdp-1.dts`)
@@ -79,6 +79,7 @@
 
 - Acer Liquid Z330 (T01)
 - CAT B35
+- Doro 8035
 - FarEasTone Smart 506 (quirky - see comment in `lk2nd/device/dts/msm8909/msm8909-1gb-qrd-skuc.dts`)
 - Haier G151 / Andromax A (quirky - see comment in `lk2nd/device/dts/msm8909/msm8909-1gb-qrd-skuc.dts`)
 - Huawei Honor 4A - scale
@@ -87,10 +88,12 @@
 - Lenovo Tab 10 (TB-X103F)
 - Mobvoi TicWatch Pro 2018 (catfish - WF12096)
 - Mobvoi TicWatch Pro 2020 (catfish_ext - WF12106)
+- Mobvoi TicWatch Pro 4G/LTE (catshark - WF11026V)
 - Nokia 6300 4G
 - Nokia 8000 4G
 - Nokia 8110 4G
 - Orbic Journey V (RC2200L)
+- Panasonic Toughbook FZ-T1
 - ZTE N818S (sapphire)
 - Lenovo Tab e10 (TB-X104F)
 
@@ -136,6 +139,8 @@
 - Redmi Note 3 Pro (kenzo)
 - Redmi Note 5A (ugglite)
 - Redmi Note 5A Prime (ugg)
+- Samsung Galaxy A01 (SM-A015F) (requires flashing [minimal DTBO](#minimal-dtb-overlay))
+- Samsung Galaxy J3 Emerge (j3popltespr)
 - Samsung Galaxy Tab A 8.0 2019 (gtowifi)
 - Sony Xperia X
 - Sony Xperia X Compact
@@ -168,6 +173,7 @@
 - OPPO Realme 2 (RMX1805/RMX1809) / C1 (RMX1811) (requires flashing [minimal DTBO](#minimal-dtb-overlay))
 - Qiku 360 N4s Snapdragon (QK1505-A02) (quirky - see comments in `lk2nd/device/dts/msm8953/msm8953-qrd-sku3.dts`)
 - Samsung Galaxy A6+
+- Samsung Galaxy J7 Perx (j7popltespr)
 - Samsung Galaxy J8 LTE
 - Samsung Tab A2 XL WIFI
 - Vsmart Joy 3 (casuarina) (requires flashing [minimal DTBO](#minimal-dtb-overlay)) 
@@ -205,6 +211,7 @@
 - Coolpad 8730L - 8730l
 - HTC One Mini 2 - memul (quirky - see comment in `lk2nd/device/dts/msm8226/msm8926-htc-memul.dts`)
 - Huawei Ascend G6 4G - G6-L11 (quirky - see comment in `lk2nd/device/dts/msm8226/msm8926-huawei-g6-l11-vb.dts`)
+- Huawei Ascend G6 - G6-L22 (quirky - see comment in `lk2nd/device/dts/msm8226/msm8926-huawei-g6-l22.dts`)
 - Huawei Watch - sturgeon
 - LG Fx0 - madai
 - LG G Watch R - lenok <!--(use `lk2nd-appended-dtb.img`)-->
@@ -213,6 +220,7 @@
 - Motorola Moto G 2014 - titan
 - Motorola Moto G 2014 LTE - thea
 - Samsung Galaxy Grand 2 - SM-G7102
+- Samsung Galaxy S III Neo - s3ve3g
 - Samsung Galaxy Tab 4 10.1 (2014) - SM-T530, SM-T531, SM-T532, SM-T535
 - Samsung Galaxy Tab 4 8.0 (2014) - SM-T330, SM-T330NU, SM-T331
 - Sony Xperia M2 - eagle (quirky - see comment in `lk2nd/device/dts/msm8226/msm8926-v2-720p-mtp.dts`)
@@ -220,6 +228,7 @@
 ### lk2nd-msm8994
 - Huawei Nexus 6P - Angler
 - LG G4 - h815
+- Motorola Moto X Pure Edition - clark
 
 ### lk2nd-msm8996
 
